@@ -231,3 +231,11 @@ __marimo__/
 
 # Local reference docs
 *.local.md
+
+# AI tooling
+.aider.conf.yml
+.notify.toml
+
+# Generated chart outputs (re-generated on deploy)
+*.png
+*.html
